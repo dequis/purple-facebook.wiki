@@ -1,3 +1,5 @@
+(...and other platforms)
+
 Debugging logs can often be very useful for determining the root cause
 of an issue. Please note, these logs often contain **sensitive** data,
 and are likely not ideal for posting in the issue tracker, or anywhere

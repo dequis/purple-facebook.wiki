@@ -6,6 +6,12 @@ Make sure `glib`, `json-glib`, `libpurple` (`pidgin`), and `zlib` are installed 
 
 If these packages came from the distribution's repository, they will likely need additional development packages, usually suffixed with `-dev`.
 
+    For Ubuntu and derivatives (Mint, etc) you will need the following packages installed:
+    * libglib2.0-dev
+    * libjson-glib-dev
+    * libpurple-dev
+    * zlib1g-dev
+
 ### Compiling
 
 You can build either from a release tarball (which is slightly easier and takes less time), or from the latest git/mercurial revision (if you *really* need something not included in the last release)

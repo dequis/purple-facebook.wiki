@@ -4,7 +4,7 @@ Debugging logs can often be very useful for determining the root cause of an iss
 
 ### Debug Log on Windows
 
-Open Command Prompt (Start -> run -> type `cmd`) and run the following commands: 
+Open [Command Prompt](http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window) and run the following commands: 
 
     set PURPLE_UNSAFE_DEBUG=1
     set PURPLE_VERBOSE_DEBUG=1

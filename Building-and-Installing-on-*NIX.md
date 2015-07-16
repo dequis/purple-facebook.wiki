@@ -4,7 +4,7 @@ Make sure `glib`, `json-glib`, `libpurple` (`pidgin`), and `zlib` are installed 
 
 If these packages came from the distribution's repository, they will likely need additional development packages, usually suffixed with `-dev`.
 
-#### Debian and derivatives (Ubuntu, Mint, etc)
+#### Debian and Derivatives (Ubuntu, Mint, etc)
   - Only required for git builds (not release tarballs):
     - `autoconf`
     - `automake`
@@ -20,7 +20,7 @@ If these packages came from the distribution's repository, they will likely need
 
 You can build either from a release tarball (which is slightly easier and takes less time), or from the latest git/mercurial revision (if you *really* need something not included in the last release).
 
-#### From a release tarball
+#### From A Release Tarball
 
 Download the latest [release tarball](https://github.com/jgeboski/purple-facebook/releases).
 
@@ -29,7 +29,7 @@ Download the latest [release tarball](https://github.com/jgeboski/purple-faceboo
     $ ./configure
     $ make
 
-#### From this git repository
+#### From the Git Repository
 
 Building from this git repository additionally requires autoconf, automake and mercurial (for `update.sh`).
 
@@ -40,7 +40,7 @@ Building from this git repository additionally requires autoconf, automake and m
 
 ### Installing
 
-#### System-wide pidgin installation
+#### System-Wide Installation
 
 For most cases just running this as root (with su or sudo) will be enough:
 
@@ -48,7 +48,7 @@ For most cases just running this as root (with su or sudo) will be enough:
 
 This will install it to `/usr/lib/purple-2`
 
-#### Local installation (to your user home)
+#### Local Installation (to your user home)
 
     $ mkdir -p ~/.purple/plugins
     $ cp pidgin/libpurple/protocols/facebook/.libs/libfacebook.so ~/.purple/plugins

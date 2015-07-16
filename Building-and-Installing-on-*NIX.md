@@ -4,7 +4,7 @@ Make sure `glib`, `json-glib`, `libpurple` (`pidgin`), and `zlib` are installed 
 
 If these packages came from the distribution's repository, they will likely need additional development packages, usually suffixed with `-dev`.
 
-For Debian and derivatives (Ubuntu, Mint, etc) you will need the following packages installed:
+#### Debian and derivatives (Ubuntu, Mint, etc)
   - Only required for git builds (not release tarballs):
     - `autoconf`
     - `automake`

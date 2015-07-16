@@ -19,7 +19,7 @@ Note: `Program Files` will be `Program Files (x86)` on 64-bit Windows.
 
 ### Building on Windows
 
-Note that this section is only relevant for development purposes. See installation section above to use the prebuilt dll.
+Note that this section is only relevant for developers. See the previous installation section for installing the plugin in windows.
 
 These instructions are simply a continuation of the ones provided by pidgin. Start by setting up a built pidgin source tree in `$PIDGIN_DEV_ROOT/win32-dev/pidgin-2.10.11`.
 

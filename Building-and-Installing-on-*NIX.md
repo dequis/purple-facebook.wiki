@@ -5,21 +5,24 @@ Make sure `glib`, `json-glib`, `libpurple` (`pidgin`), and `zlib` are installed 
 If these packages came from the distribution's repository, they will likely need additional development packages, usually suffixed with `-dev`.
 
 For Debian and derivatives (Ubuntu, Mint, etc) you will need the following packages installed:
-  - `autoconf` and `automake`
+  - Only required for git builds (not release tarballs):
+    - `autoconf`
+    - `automake`
+    - `libtool`
+    - `mercurial`
   - `build-essential`
   - `libglib2.0-dev`
   - `libjson-glib-dev`
   - `libpurple-dev`
-  - `libtool`
   - `zlib1g-dev`
 
 ### Compiling
 
-You can build either from a release tarball (which is slightly easier and takes less time), or from the latest git/mercurial revision (if you *really* need something not included in the last release)
+You can build either from a release tarball (which is slightly easier and takes less time), or from the latest git/mercurial revision (if you *really* need something not included in the last release).
 
 #### From a release tarball
 
-Download the [last release tarball from this link](https://github.com/jgeboski/purple-facebook/releases)
+Download the latest [release tarball](https://github.com/jgeboski/purple-facebook/releases).
 
     $ tar xvf purple-facebook-*.tar.gz
     $ cd purple-facebook-*
@@ -28,8 +31,7 @@ Download the [last release tarball from this link](https://github.com/jgeboski/p
 
 #### From this git repository
 
-Building from this git repository additionally requires
-autoconf, automake and mercurial (for `update.sh`)
+Building from this git repository additionally requires autoconf, automake and mercurial (for `update.sh`).
 
     $ git clone https://github.com/jgeboski/purple-facebook.git
     $ cd purple-facebook

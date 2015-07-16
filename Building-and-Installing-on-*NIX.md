@@ -1,16 +1,17 @@
-(...and other platforms)
-
 ### Dependencies
 
 Make sure `glib`, `json-glib`, `libpurple` (`pidgin`), and `zlib` are installed with their headers and development information.
 
 If these packages came from the distribution's repository, they will likely need additional development packages, usually suffixed with `-dev`.
 
-    For Ubuntu and derivatives (Mint, etc) you will need the following packages installed:
-    * libglib2.0-dev
-    * libjson-glib-dev
-    * libpurple-dev
-    * zlib1g-dev
+For Debian and derivatives (Ubuntu, Mint, etc) you will need the following packages installed:
+  - `autoconf` and `automake`
+  - `build-essential`
+  - `libglib2.0-dev`
+  - `libjson-glib-dev`
+  - `libpurple-dev`
+  - `libtool`
+  - `zlib1g-dev`
 
 ### Compiling
 
@@ -43,7 +44,7 @@ For most cases just running this as root (with su or sudo) will be enough:
 
     # make install
 
-This will install it to /usr/lib/purple-2/
+This will install it to `/usr/lib/purple-2`
 
 #### Local installation (to your user home)
 

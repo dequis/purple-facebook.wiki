@@ -53,6 +53,6 @@ This will install it to `/usr/lib/purple-2`
     $ mkdir -p ~/.purple/plugins
     $ cp pidgin/libpurple/protocols/facebook/.libs/libfacebook.so ~/.purple/plugins
 
-### Usage
+### Using the Plugin
 
-See: [Using the Plugin](Using-the-Plugin)
+See: [Basic Usage](Using-the-Plugin#basic-usage)

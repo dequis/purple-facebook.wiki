@@ -4,13 +4,7 @@
 2. Copy the downloaded `libjson-glib-1.0.dll` to `C:\Program Files\Pidgin`
 3. Download the latest `libfacebook.dll` from the [releases][dl2]
 4. Copy the downloaded `libfacebook.dll` to `C:\Program Files\Pidgin\plugins`
-5. Restart pidgin
-6. Add a new account or modify your existing one with the following details:
-
-    * Protocol: "Facebook" (**NOT** "Facebook (XMPP)")
-    * Username: Either your email, facebook username or phone will work. If you
-      had "username@chat.facebook.com", remove the "@chat.facebook.com" part.
-
+6. See: [Basic Usage](Using-the-Plugin#basic-usage)
 
 Note: `Program Files` will be `Program Files (x86)` on 64-bit Windows.
 

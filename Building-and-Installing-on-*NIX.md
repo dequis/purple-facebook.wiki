@@ -55,4 +55,4 @@ This will install it to `/usr/lib/purple-2`
 
 ### Using the Plugin
 
-See: [Basic Usage](Using-the-Plugin#basic-usage)
+See: [Basic Usage](Home#basic-usage)

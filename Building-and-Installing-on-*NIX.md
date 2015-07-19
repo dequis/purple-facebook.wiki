@@ -40,6 +40,12 @@ Building from this git repository additionally requires autoconf, automake and m
 
 ### Installing
 
+#### As a package
+
+If your operating system uses a package manager to keep track of files and programs, it's best to follow this approach. Install checkinstall, i.e. by running `sudo apt-get install checkinstall` in Ubuntu. Following command will make a package and install it:
+
+    $ sudo checkinstall
+
 #### System-Wide Installation
 
 For most cases just running this as root (with su or sudo) will be enough:

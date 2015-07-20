@@ -22,9 +22,7 @@ Below are a list of instructions for installing binary packages on various *NIX 
 2. Add the repository key:
 
    ```
-   $ wget http://download.opensuse.org/repositories/home:/jgeboski/<version>/Release.key
-   $ sudo apt-key add Release.key
-   $ rm Release.key
+   $ wget -O- http://download.opensuse.org/repositories/home:/jgeboski/<version>/Release.key | sudo apt-key add -
    ```
 
    Note: Replace `<version>` with your version (most right column) from the table above.

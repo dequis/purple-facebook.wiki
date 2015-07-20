@@ -1,4 +1,4 @@
-Below are a list of instructions for installing binary packages on various *NIX distributions.  If your distribution is not listed below, you will need to [build](Building-on-*NIX]) the plugin.
+Below are a list of instructions for installing binary packages on various *NIX distributions.  If your distribution is not listed below, you will need to [build](Building-on-*NIX) the plugin.
 
 ### Debian and Ubuntu
 

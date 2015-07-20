@@ -21,12 +21,12 @@ Below are a list of instructions for installing binary packages on various *NIX 
 
 2. Add the repository key:
 
-   `wget -O- https://api.opensuse.org/source/home:jgeboski/_pubkey | sudo apt-key add -`
+   `$ wget -O- https://api.opensuse.org/source/home:jgeboski/_pubkey | sudo apt-key add -`
 
 3. Update the package index:
 
-   `sudo apt-get update`
+   `$ sudo apt-get update`
 
 4. Install the plugin:
 
-   `sudo apt-get install purple-facebook`
+   `$ sudo apt-get install purple-facebook`

@@ -17,5 +17,5 @@ It should be noted that this plugin is still a work in progress, and there are m
     If you previously had
     `username@chat.facebook.com`, remove the `@chat.facebook.com` part.
 
-[w1]: Building-and-Installing-on-*NIX
+[w1]: Installing-on-*NIX
 [w2]: Installing-on-Windows

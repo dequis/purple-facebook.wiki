@@ -5,4 +5,4 @@
 Note: `Program Files` will be `Program Files (x86)` on 64-bit Windows.
 
 [dl1]: https://github.com/jgeboski/purple-facebook/releases/download/downloads/libjson-glib-1.0.dll
-[dl2]: https://github.com/jgeboski/purple-facebook/releases/download/565fbae05259/libfacebook.dll
+[dl2]: https://ci.voidium.net/job/purple-facebook/lastSuccessfulBuild/artifact/source/win32-install-dir/plugins/libfacebook.dll

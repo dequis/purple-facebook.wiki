@@ -2,6 +2,8 @@ Debugging logs can often be very useful for determining the root cause of an iss
 
 ### Debug Log on Windows
 
+**Before continuing, ensure pidgin is not running.**
+
 Open [Command Prompt](http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window) and run the following commands: 
 
     set PURPLE_UNSAFE_DEBUG=1
@@ -15,6 +17,8 @@ Notes:
   -  The debug log will reside in `%USERPROFILE%`, which is echoed above.
 
 ### Debug Log on *NIX
+
+**Before continuing, ensure pidgin is not running.**
 
 In a terminal run the following command:
 

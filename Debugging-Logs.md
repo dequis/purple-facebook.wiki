@@ -1,8 +1,8 @@
-Debugging logs can often be very useful for determining the root cause of an issue. Please note, these logs often contain **sensitive** data, and are likely not ideal for posting in the issue tracker, or anywhere public for that matter. If a log has has been request from you, it is preferred you email it directly to the developer, jgeboski@gmail.com, to prevent from publicly displaying the log. By emailing a debugging log to the developer, you understand there is a risk of your sensitive information potentially being exposed. Before submitting a debugging log, it is *highly* recommended that you **change you password**, or **reset your app password**.
+Debugging logs can often be very useful for determining the root cause of an issue. Please note, these logs often contain **sensitive** data, and are likely not ideal for posting to the issue tracker, public pastebins, or anywhere else. If a log has has been request from you, it is preferred you email it directly to the developer, jgeboski@gmail.com, to prevent from publicly displaying the log. By emailing a debugging log to the developer, you understand there is a risk of your sensitive information potentially being exposed. Before submitting a debugging log, it is *highly* recommended that you **change you password**, or **reset your app password**.
 
 ### Debug Log on Windows
 
-1. Read the important information at the [top]()
+1. **Read the important information at the [top]()**
 2. Start pidgin, if it is not already running
 3. Disable *all* accounts, except the account to debug
 4. Quit pidgin completely and ensure it is not running
@@ -24,7 +24,7 @@ Notes:
 
 ### Debug Log on *NIX
 
-1. Read the important information at the [top]()
+1. **Read the important information at the [top]()**
 2. Start pidgin, if it is not already running
 3. Disable *all* accounts, except the account to debug
 4. Quit pidgin completely and ensure it is not running

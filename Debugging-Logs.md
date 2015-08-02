@@ -2,7 +2,7 @@ Debugging logs can often be very useful for determining the root cause of an iss
 
 ### Debug Log on Windows
 
-1. **Read the important information at the [top]()**
+1. **Read the important information at the [top](#)**
 2. Start pidgin, if it is not already running
 3. Disable *all* accounts, except the account to debug
 4. Quit pidgin completely and ensure it is not running
@@ -24,7 +24,7 @@ Notes:
 
 ### Debug Log on *NIX
 
-1. **Read the important information at the [top]()**
+1. **Read the important information at the [top](#)**
 2. Start pidgin, if it is not already running
 3. Disable *all* accounts, except the account to debug
 4. Quit pidgin completely and ensure it is not running

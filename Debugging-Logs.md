@@ -1,28 +1,36 @@
-Debugging logs can often be very useful for determining the root cause of an issue. Please note, these logs often contain **sensitive** data, and are likely not ideal for posting in the issue tracker, or anywhere public for that matter. If a log has has been request from you, it is preferred you email it directly to the developer, jgeboski@gmail.com, to prevent from publicly displaying the log. By emailing a debugging log to the developer, you understand there is a risk of your sensitive information potentially being exposed. Before submitting a debugging log, it is recommended you change you password, or reset your app password.
+Debugging logs can often be very useful for determining the root cause of an issue. Please note, these logs often contain **sensitive** data, and are likely not ideal for posting in the issue tracker, or anywhere public for that matter. If a log has has been request from you, it is preferred you email it directly to the developer, jgeboski@gmail.com, to prevent from publicly displaying the log. By emailing a debugging log to the developer, you understand there is a risk of your sensitive information potentially being exposed. Before submitting a debugging log, it is *highly* recommended that you **change you password**, or **reset your app password**.
 
 ### Debug Log on Windows
 
-**Before continuing, ensure pidgin is not running.**
+1. Start pidgin, if it is not already running
+2. Disable *all* accounts, except the account to debug
+3. Quit pidgin completely and ensure it is not running
+4. Open [Command Prompt][ws1] and run the following commands: 
 
-Open [Command Prompt](http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window) and run the following commands: 
-
-    set PURPLE_UNSAFE_DEBUG=1
-    set PURPLE_VERBOSE_DEBUG=1
-    cd "C:\Program Files\Pidgin"
-    pidgin.exe --debug 2>&1 > "%USERPROFILE%\pidgin.log"
-    echo %USERPROFILE%
+```
+set PURPLE_UNSAFE_DEBUG=1
+set PURPLE_VERBOSE_DEBUG=1
+cd "C:\Program Files\Pidgin"
+pidgin.exe --debug 2>&1 > "%USERPROFILE%\pidgin.log"
+echo %USERPROFILE%
+```
 
 Notes:
   - `Program Files` will be `Program Files (x86)` on 64-bit Windows.
   -  The debug log will reside in `%USERPROFILE%`, which is echoed above.
 
+[ws1]: http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window
+
 ### Debug Log on *NIX
 
-**Before continuing, ensure pidgin is not running.**
+1. Start pidgin, if it is not already running
+2. Disable *all* accounts, except the account to debug
+3. Quit pidgin completely and ensure it is not running
+4. In a terminal run the following command:
 
-In a terminal run the following command:
-
-    $ PURPLE_UNSAFE_DEBUG=1 PURPLE_VERBOSE_DEBUG=1 pidgin --debug &> pidgin.log
+```
+$ PURPLE_UNSAFE_DEBUG=1 PURPLE_VERBOSE_DEBUG=1 pidgin --debug &> pidgin.log
+```
 
 ### Obtaining a GDB Backtrace
 

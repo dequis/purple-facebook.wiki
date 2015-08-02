@@ -2,10 +2,11 @@ Debugging logs can often be very useful for determining the root cause of an iss
 
 ### Debug Log on Windows
 
-1. Start pidgin, if it is not already running
-2. Disable *all* accounts, except the account to debug
-3. Quit pidgin completely and ensure it is not running
-4. Open [Command Prompt][ws1] and run the following commands: 
+1. Read the important information at the [top]()
+2. Start pidgin, if it is not already running
+3. Disable *all* accounts, except the account to debug
+4. Quit pidgin completely and ensure it is not running
+5. Open [Command Prompt][ws1] and run the following commands: 
 
 ```
 set PURPLE_UNSAFE_DEBUG=1
@@ -23,10 +24,11 @@ Notes:
 
 ### Debug Log on *NIX
 
-1. Start pidgin, if it is not already running
-2. Disable *all* accounts, except the account to debug
-3. Quit pidgin completely and ensure it is not running
-4. In a terminal run the following command:
+1. Read the important information at the [top]()
+2. Start pidgin, if it is not already running
+3. Disable *all* accounts, except the account to debug
+4. Quit pidgin completely and ensure it is not running
+5. In a terminal run the following command:
 
 ```
 $ PURPLE_UNSAFE_DEBUG=1 PURPLE_VERBOSE_DEBUG=1 pidgin --debug &> pidgin.log

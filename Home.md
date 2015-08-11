@@ -19,3 +19,34 @@ It should be noted that this plugin is still a work in progress, and there are m
 
 [w1]: Installing-on-*NIX
 [w2]: Installing-on-Windows
+
+## Frequently Asked Questions
+
+#### How do I check the current plugin version?
+
+Go to `Help => Plugin Information` in pidgin.
+
+#### Login fails, the debug window says `jabber: Got a result iq with id`[...]
+
+That's an error from the XMPP plugin. You're not using this one. See step 3 above.
+
+#### The plugin doesn't load on windows
+
+Ensure you're using the `libjson-glib-1.0.dll` provided in the downloads section of this plugin, placed in the correct directory. If you had another one for a different plugin (for example, skypeweb), you can replace it with this one, as they are backwards compatible.
+
+#### How do I "mute" a groupchat?
+
+There's [no support for the server-side "mute" feature](https://github.com/jgeboski/purple-facebook/issues/76#issuecomment-129710666), but this can be solved easily from pidgin.
+
+Two methods, either blacklist a groupchat by saving it and keeping it closed:
+
+* Save the chat you want to mute to the buddy list
+* Mark it as persistent
+* Close it
+* It should still receive the chat messages without popping up, the chat entry in the buddy list will just display as bold
+
+Or whitelist the chats you care about and stop everything else from opening windows:
+
+* Open a few chats that you're interested in and save them to the buddy list
+* Mark them as persistent.
+* Under the account settings, go to the "Advanced" tab, and uncheck "Open new group chats with incoming messages."

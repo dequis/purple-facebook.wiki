@@ -50,3 +50,9 @@ Or whitelist the chats you care about and stop everything else from opening wind
 * Open a few chats that you're interested in and save them to the buddy list
 * Mark them as persistent.
 * Under the account settings, go to the "Advanced" tab, and uncheck "Open new group chats with incoming messages."
+
+#### After upgrading the plugin, some features that should work (like image thumbnails) seem to be broken
+
+In the **pidgin accounts window**, try deleting this account and re-add it. Reconnect and try again.
+
+If it still doesn't work, [file an issue](https://github.com/jgeboski/purple-facebook/issues/new).

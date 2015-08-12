@@ -56,3 +56,14 @@ Or whitelist the chats you care about and stop everything else from opening wind
 In the **pidgin accounts window**, try deleting this account and re-add it. Reconnect and try again.
 
 If it still doesn't work, [file an issue](https://github.com/jgeboski/purple-facebook/issues/new).
+
+#### I received an email/sms saying I logged in from a new location
+
+This is normal the first time you log in.
+
+* The application name is shown as "facebook for android" (since this plugin connects in the same way as facebook messenger for android).
+* The IP shown in the details should match [yours](https://www.google.com/search?q=what+is+my+ip) *(unless your ISP or local network administrator requires using a proxy - if you don't know what a "proxy" is, you don't have one)*
+* The location shown is approximate, and might be incorrect.
+* In the case of SMS, the notification might arrive with a delay of a few hours.
+
+The "security" tab of the facebook settings has a few interesting sections, such as [app passwords](https://www.facebook.com/settings?tab=security&section=per_app_passwords) (highly recommended for extra security) and [a list of current logged sessions](https://www.facebook.com/settings?tab=security&section=sessions&view). The ones from this plugin are listed in the "messenger" section.

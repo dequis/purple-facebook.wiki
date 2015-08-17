@@ -53,7 +53,7 @@ Or whitelist the chats you care about and stop everything else from opening wind
 
 #### After upgrading the plugin, some features that should work (like image thumbnails) seem to be broken
 
-In the **pidgin accounts window**, try deleting this account and re-add it. Reconnect and try again.
+In the **pidgin accounts window**, try deleting this account and re-add it. Reconnect and try again. ([see this comment for the reason behind this](https://github.com/jgeboski/purple-facebook/issues/85#issuecomment-128251981))
 
 If it still doesn't work, [file an issue](https://github.com/jgeboski/purple-facebook/issues/new).
 

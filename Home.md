@@ -57,6 +57,8 @@ In the **pidgin accounts window**, try deleting this account and re-add it. Reco
 
 If it still doesn't work, [file an issue](https://github.com/jgeboski/purple-facebook/issues/new).
 
+NB: Deleting and re-adding the account will mean you have to move all the buddies back into the groups/contacts you had moved them to previously.
+
 #### I received an email/sms saying I logged in from a new location
 
 This is normal the first time you log in.

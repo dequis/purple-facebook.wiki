@@ -46,3 +46,15 @@ $ PURPLE_UNSAFE_DEBUG=1 PURPLE_VERBOSE_DEBUG=1 pidgin --debug &> pidgin.log
         -ex "set pagination off" \
         -ex run -ex bt \
         --args pidgin --debug
+
+### Obtaining a Valgrind Report
+
+    $ PURPLE_UNSAFE_DEBUG=1 PURPLE_VERBOSE_DEBUG=1 valgrind \
+        --tool=memcheck \
+        --leak-check=yes \
+        --leak-resolution=high \
+        --num-callers=20 \
+        --trace-children=no \
+        --child-silent-after-fork=yes \
+        --track-fds=yes \
+        pidgin --debug &> pidgin-valgrind.log

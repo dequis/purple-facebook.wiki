@@ -14,7 +14,6 @@ If these packages came from the distribution's repository, they will likely need
   - `libglib2.0-dev`
   - `libjson-glib-dev`
   - `libpurple-dev`
-  - `zlib1g-dev`
 
 ### Compiling
 

@@ -21,7 +21,7 @@ You can build either from a release tarball (which is slightly easier and takes 
 
 #### From A Release Tarball
 
-Download the latest [release tarball](https://github.com/jgeboski/purple-facebook/releases).
+Download the latest [release tarball](https://github.com/jgeboski/purple-facebook/releases) (the first .tar.gz, not the ones labeled "source code")
 
     $ tar xvf purple-facebook-*.tar.gz
     $ cd purple-facebook-*

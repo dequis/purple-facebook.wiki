@@ -1,4 +1,4 @@
-The purple-facebook plugin is a replacement for the builtin Facebook XMPP plugin. Facebook is in the process of [shutting down](https://developers.facebook.com/docs/chat) their XMPP service, which will inevitably break existing support.
+The purple-facebook plugin is a replacement for the builtin Facebook XMPP plugin.
 
 As part of Google Summer of Code (GSoC) 2015, jgeboski worked on a plugin for libpurple to support the newer Facebook Messenger protocol. The plugin is implemented for the development version of libpurple, purple3, which has yet to be released. The purple-facebook project simply back-ports the purple3 plugin to purple2, which is the released version of libpurple.
 

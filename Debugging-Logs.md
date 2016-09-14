@@ -1,6 +1,6 @@
 Debugging logs can often be very useful for determining the root cause of an issue. Please note, these logs often contain **sensitive** data, and are likely not ideal for posting to the issue tracker, public pastebins, or anywhere else.
 
-If a log has been requested from you, you should email it directly to the developer, jgeboski@gmail.com, to prevent from publicly displaying the log. **Please DO NOT email for general support issues**, use the issue tracker instead. It keeps things organized and it means other people can help too. Also consider searching for old issues first, since your question might be answered already.
+If a log has been requested from you, you should email it directly to the developer, dx@dxzone.com.ar, to prevent from publicly displaying the log. **Please DO NOT email for general support issues**, use the issue tracker instead. It keeps things organized and it means other people can help too. Also consider searching for old issues first, since your question might be answered already.
 
 By sending a debugging log, you understand there is a risk of your sensitive information potentially being exposed. Before submitting a debugging log, it is *highly* recommended that you **change your password**, or **reset your app password**.
 

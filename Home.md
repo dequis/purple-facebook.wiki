@@ -17,6 +17,10 @@ As of October 18, 2015, jgeboski's GSoC work was merged into the mainline Pidgin
     If you previously had
     `username@chat.facebook.com`, remove the `@chat.facebook.com` part.
 
+  - **Password**: Using an [app password](https://www.facebook.com/settings?tab=security&section=per_app_passwords) is highly recommended.
+
+    (The application name it asks when creating the password doesn't matter. Unlike other messaging services, there's no need to enable two factor authentication to use app passwords)
+
 [w1]: Installing-on-*NIX
 [w2]: Installing-on-Windows
 

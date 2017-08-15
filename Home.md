@@ -1,9 +1,5 @@
 The purple-facebook plugin is a replacement for the builtin Facebook XMPP plugin.
 
-As part of Google Summer of Code (GSoC) 2015, jgeboski worked on a plugin for libpurple to support the newer Facebook Messenger protocol. The plugin is implemented for the development version of libpurple, purple3, which has yet to be released. The purple-facebook project simply back-ports the purple3 plugin to purple2, which is the released version of libpurple.
-
-As of October 18, 2015, jgeboski's GSoC work was merged into the mainline Pidgin project. It will appear in the next *major* release of Pidgin.
-
 ## Basic usage
 
 1. Install the plugin, following either:
@@ -73,3 +69,9 @@ This is normal the first time you log in.
 * In the case of SMS, the notification might arrive with a delay of a few hours.
 
 The "security" tab of the facebook settings has a few interesting sections, such as [app passwords](https://www.facebook.com/settings?tab=security&section=per_app_passwords) (highly recommended for extra security) and [a list of current logged sessions](https://www.facebook.com/settings?tab=security&section=sessions&view). The ones from this plugin are listed in the "messenger" section.
+
+## History
+
+As part of Google Summer of Code (GSoC) 2015, jgeboski worked on a plugin for libpurple to support the newer Facebook Messenger protocol. The plugin is implemented for the development version of libpurple, purple3, which has yet to be released. The purple-facebook project simply back-ports the purple3 plugin to purple2, which is the released version of libpurple.
+
+As of October 18, 2015, jgeboski's GSoC work was merged into the mainline Pidgin project. It will appear in the next *major* release of Pidgin.
